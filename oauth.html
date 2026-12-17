@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OAuth 授權碼</title>
+<style>
+body { font-family: sans-serif; margin: 2rem; line-height: 1.6; }
+#code { font-size: 2rem; font-weight: bold; word-break: break-all; padding: 1rem; border: 1px solid #ccc; border-radius: 8px; user-select: all; }
+</style>
+</head>
+<body>
+<h1>OAuth 授權碼</h1>
+<p>請複製下方授權碼，貼回聊天室。</p>
+<div id="code"></div>
+<script>
+const code = new URLSearchParams(window.location.search).get("code");
+document.getElementById("code").textContent = code || "未找到 code 參數";
+</script>
+</body>
+</html>
